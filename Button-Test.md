@@ -1,1 +1,1 @@
-<button type="button">Click Me!</button>
+<strong>Click Me!</strong>
