@@ -1,4 +1,4 @@
 <h1>Pipeline Documentation</h1>
 <ul>
-   <li>Implementing Issues</li>
+   <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Creating-New-Issues-In-The-Project">Implementing Issues</a></li>
 </ul>
