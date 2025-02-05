@@ -1,0 +1,42 @@
+<ins><b>Name:</b></ins> Sandwalker <br/>
+<ins><b>Type:</b></ins> Auxiliary <br/>
+
+<ins><b>Description:</b></ins> A powerful stealth attacker. Is capable of sneaking up on unsuspecting targets, dealing large amounts of damage before slinking back into the sand. Not able to withstand a counter-attack due to their lack of armor, but their speed and ability to disappear as quickly as they appeared help to negate that problem. <br/>
+
+<ins><b>Flavor Text:</b></ins> The nation's silent assassins, feared by even the most confident of StoneCasters. One wrong move can bring their dual blades down upon your neck, silencing what life you had left. <br/>
+
+<ins><b>Visual Description:</b></ins> Lightly armored, covered completely in cloth. Carries two long curved daggers that are enchanted to rend apart both armor and golem material. <br/>
+
+<ins><b>Stats</b></ins> <br/>
+<i>Health:</i> 22 <br/>
+<i>Movement:</i> 7 <br/>
+<i>Strength:</i> 7 <br/>
+<i>Mana:</i> 0 <br/>
+<i>Dexterity:</i> 5 <br/>
+<i>Luck:</i> 3 <br/>
+<i>Resolve:</i> 10 <br/>
+<i>Piercing Defense:</i> 3 <br/>
+<i>Slashing Defense:</i> 2 <br/>
+<i>Crushing Defense:</i> 2 <br/>
+<i>Magic Defense:</i> 1 <br/>
+
+<ins><b>Abilities</b></ins>
+<ul>
+   <li><i>Strike from the Sand:</i> If this unit attacks an enemy unit while this unit is cloaked, that attack adds 10 to its strength.</li>
+</ul>
+
+<ins><b>Actions</b></ins>
+<ul>
+   <li><i>Cloak: The unit becomes invisible to enemy units. This unit remains cloaked unless an enemy ends its movement adjacent to this unit. This unit can only cloak when no enemy units are within 5 hexes.</i></li>
+</ul>
+
+<ins><b>Weapons</b></ins> <br/>
+<b>Dual Magical Daggers</b> <br/>
+<i>Damage Type:</i> Slashing <br/>
+<i>Range:</i> 1 <br/>
+<i>Power:</i> 5 <br/>
+<i>Abilities:</i>
+<ul>
+   <li><i>Blessed Daggers:</i> This attack ignores the target units defense.</li>
+</ul>
+
