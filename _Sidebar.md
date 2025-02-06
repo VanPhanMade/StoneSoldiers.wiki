@@ -7,5 +7,5 @@
 <h2>Desert Faction</h2>
 <h3>Auxiliaries</h3>
 <ul>
-   <li><a href="">Sandwalker</a></li>
+   <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Sandwalker-Unit-Profile">Sandwalker</a></li>
 </ul>
