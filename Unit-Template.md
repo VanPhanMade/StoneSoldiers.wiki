@@ -27,7 +27,7 @@
 
 <ins><b>Actions</b></ins>
 <ul>
-   <li><i>*Action Name*</i> *Action Description*</li>
+   <li><i>*Action Name*</i> *Action Descriptio*</li>
 </ul>
 
 <ins><b>Weapons</b></ins> <br/>
@@ -37,5 +37,5 @@
 <i>Power:</i> <br/>
 <i>Abilities:</i>
 <ul>
-   <li><i>*Ability Name*</i>*Ability Description*</li>
+   <li><i>*Ability Name*</i> *Ability Description*</li>
 </ul>
