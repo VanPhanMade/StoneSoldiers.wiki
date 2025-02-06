@@ -4,6 +4,7 @@
 </ul>
 
 <h1>Unit Profiles</h1>
+<a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Unit-Template">Unit Template</a>
 <h2>Desert Faction</h2>
 <h3>Auxiliaries</h3>
 <ul>
