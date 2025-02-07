@@ -1,0 +1,38 @@
+<ins><b>Name:</b></ins> Eagle <br/>
+<ins><b>Type:</b></ins> Golem <br/>
+<ins><b>Stability:</b> Unstable <br/>
+
+<ins><b>Description:</b></ins> This golem is shaped similar to an eagle. This unit has two primary roles: scouting and hitting backline units. With its, mobility and the ability to fly over impassible terrain, this unit is able to reach areas the enemy is not prepared for and can spot units for the main armies advance<br/>
+
+<ins><b>Flavor Text:</b></ins> These golems serve as a Caster's personal reconnaissance, spotting the enemy and providing crucial intel for preparing ambushes. Once its observational tasks are completed, it goes on the attack, striking where the enemy is at its weakest.<br/>
+
+<ins><b>Visual Description:</b></ins> This unit is just an eagle, although it should have some embellishments to makeit  clear it is made from sand.<br/>
+
+<ins><b>Stats</b></ins> <br/>
+<i>Health:</i> 32 <br/>
+<i>Movement:</i> 7 <br/>
+<i>Strength:</i> 6 <br/>
+<i>Mana:</i> 2 <br/>
+<i>Dexterity:</i> 5 <br/>
+<i>Luck:</i> 1 <br/>
+<i>Resolve:</i> 10 <br/>
+<i>Piercing Defense:</i> 6 <br/>
+<i>Slashing Defense:</i> 4 <br/>
+<i>Crushing Defense:</i> 3 <br/>
+<i>Magic Defense:</i> 3 <br/>
+
+<ins><b>Abilities</b></ins>
+<ul>
+   <li><i>Flying:</i> This unit can move onto any tile. The movement cost to enter any tile is always 1.</li>
+</ul>
+
+<ins><b>Actions</b></ins> <br/>
+<i>N/a</i>
+
+<ins><b>Weapons</b></ins> <br/>
+<b>Claws</b> <br/>
+<i>Damage Type:</i> Slashing <br/>
+<i>Range:</i> 1 <br/>
+<i>Power:</i> 4 <br/>
+<i>Abilities:</i> <br/>
+<i>N/a</i>
