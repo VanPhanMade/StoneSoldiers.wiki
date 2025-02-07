@@ -11,7 +11,13 @@
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Special-Forces-StoneCaster">Special Forces StoneCaster</a></li>
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Forward-Assault-StoneCaster">Forward Assault StoneCaster</a></li>
 </ul>
+<h3>Golems</h3>
+<ul>
+   <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Eagle">Special Forces StoneCaster</a></li>
+   <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Lion-Anubis">Special Forces StoneCaster</a></li>
+</ul>
 <h3>Auxiliaries</h3>
 <ul>
+   <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Horse-Archer"></a></li>
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Sandwalker-Unit-Profile">Sandwalker</a></li>
 </ul>
