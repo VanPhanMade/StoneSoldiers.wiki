@@ -6,6 +6,10 @@
 <h1>Unit Profiles</h1>
 <a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Unit-Template">Unit Template</a>
 <h2>Desert Faction</h2>
+<h3>StoneCasters</h3>
+<ul>
+   <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Special-Forces-StoneCaster">Special Forces StoneCaster</a></li>
+</ul>
 <h3>Auxiliaries</h3>
 <ul>
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Sandwalker-Unit-Profile">Sandwalker</a></li>
