@@ -2,11 +2,11 @@
 <ins><b>Type:</b></ins> Golem <br/>
 <ins><b>Stability:</b> Unstable <br/>
 
-<ins><b>Description:</b></ins> <br/>
+<ins><b>Description:</b></ins> This golem is the alpha striker of the desert's golems, moving quickly in their lion forms before committing to their final charge as the Anubis. These units are heavy hitters, crushing all that is put before them.<br/>
 
-<ins><b>Flavor Text:</b></ins> <br/>
+<ins><b>Flavor Text:</b></ins> The fear these units have on those who have been unfortunate enough to face them is palpable. Seemingly spawning in from the sand and devastating those before them, those who survive watch them simply disappear back into the sand.<br/>
 
-<ins><b>Visual Description:</b></ins> <br/>
+<ins><b>Visual Description:</b></ins> The lion is just that, a lion. The Anubis is also an Anubis, carrying a khopesh in one hand and leaving its other hand open for crushing its enemies.<br/>
 
 <ins><b>Stats</b></ins> <br/>
 <i>Health:</i> 28 <br/>
@@ -28,12 +28,26 @@
 
 <ins><b>Actions</b></ins> <br/>
 <ul>
-   <li><i>Change Form:</i> This unit switches its active form (lion to anubis or anubis to lion).</li>
+   <li><i>Change Form:</i> This unit switches its active form (lion to Anubis or Anubis to lion).</li>
 </ul>
 
 <ins><b>Weapons</b></ins> <br/>
-<b>Claws</b> <br/>
+<b>Claws (Lion)</b> <br/>
 <i>Damage Type:</i> Slashing <br/>
+<i>Range:</i> 1 <br/>
+<i>Power:</i> 4 <br/>
+<i>Abilities:</i> <br/>
+<i>N/a</i>
+
+<b>Kopesh (Anubis)</b> <br/>
+<i>Damage Type:</i> Slashing <br/>
+<i>Range:</i> 1 <br/>
+<i>Power:</i> 7 <br/>
+<i>Abilities:</i> <br/>
+<i>N/a</i>
+
+<b>Punching (Anubis)</b> <br/>
+<i>Damage Type:</i> Crushing <br/>
 <i>Range:</i> 1 <br/>
 <i>Power:</i> 4 <br/>
 <i>Abilities:</i> <br/>
