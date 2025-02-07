@@ -2,7 +2,7 @@
 <ins><b>Type:</b></ins> Golem <br/>
 <ins><b>Stability:</b> Unstable <br/>
 
-<ins><b>Description:</b></ins> \<br/>
+<ins><b>Description:</b></ins> <br/>
 
 <ins><b>Flavor Text:</b></ins> <br/>
 
