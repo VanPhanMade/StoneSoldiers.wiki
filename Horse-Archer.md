@@ -7,7 +7,7 @@
 
 <ins><b>Visual Description:</b></ins> A mounted unit carrying a bow and a short sword. Wearing cloth armor that obscures the unit's form. The horse is wearing no armor, only having the minimum gear required for riding.<br/>
 
-<ins><b>Stats</b></ins> <br/
+<ins><b>Stats</b></ins> <br/>
 <i>Health:</i> 15 <br/>
 <i>Movement:</i> 8 <br/>
 <i>Strength:</i> 3 <br/>
