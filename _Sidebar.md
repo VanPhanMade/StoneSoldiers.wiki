@@ -9,6 +9,7 @@
 <h3>StoneCasters</h3>
 <ul>
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Special-Forces-StoneCaster">Special Forces StoneCaster</a></li>
+   <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Forward-Assault-StoneCaster">Forward Assault StoneCaster</a></li>
 </ul>
 <h3>Auxiliaries</h3>
 <ul>
