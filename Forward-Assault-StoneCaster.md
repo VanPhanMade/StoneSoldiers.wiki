@@ -1,11 +1,11 @@
 <ins><b>Name:</b></ins> Forward Assault StoneCaster <br/>
 <ins><b>Type:</b></ins> StoneCaster <br/>
 
-<ins><b>Description:</b></ins> *A description of the unit*<br/>
+<ins><b>Description:</b></ins> A StoneCaster trained in forward assaults, crashing into the enemy's lines and disrupting their ability to fight while flankers wrap around and destroy the backlines. A skilled warrior and mage, these warriors strike fear in the hearts of their enemy and can cause many to rally well before they normally would.<br/>
 
-<ins><b>Flavor Text:</b></ins> *The in-game flavor text for the unit* <br/>
+<ins><b>Flavor Text:</b></ins> A master of the charge, these warrior mages are capable of pushing aside forces of stone as if they were sand. <br/>
 
-<ins><b>Visual Description:</b></ins> *Visual description of the unit for design* <br/>
+<ins><b>Visual Description:</b></ins> This StoneCaster is mounted on a horse, giving it its enhanced movement. Wearing some leather armor and cloth, this unit is more heavily armored than many other warriors from this faction. They carry a cavalry Kopesh, longer than a standard infantry Kopesh to compensate for the height added by their mount. They are wearing a small wooden buckler, which provides minor defensive bonuses but is mainly their as a focus point for their shield spell. <br/>
 
 <ins><b>Stats</b></ins> <br/>
 <i>Health:</i> 45<br/>
