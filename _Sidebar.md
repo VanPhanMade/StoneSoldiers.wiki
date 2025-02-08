@@ -21,3 +21,9 @@
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Horse-Archer">Horse Archer</a></li>
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Sandwalker-Unit-Profile">Sandwalker</a></li>
 </ul>
+<h2>Forest Faction</h2>
+<h3>Auxiliaries</h3>
+<ul>
+   <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Deer-Rider">Deer Rider</a></li>
+   <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Martial-Warrior">Martial Warrior</a></li>
+</ul>
