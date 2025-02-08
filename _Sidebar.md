@@ -23,7 +23,7 @@
 </ul>
 <h2>Forest Faction</h2>
 <h3>
-   <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Petrified-Wood-Golem">Petrified Wood Golem</a><li>
+   <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Petrified-Wood-Golem">Petrified Wood Golem</a></li>
 </h3>
 <h3>Auxiliaries</h3>
 <ul>
