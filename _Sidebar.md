@@ -22,9 +22,14 @@
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Sandwalker-Unit-Profile">Sandwalker</a></li>
 </ul>
 <h2>Forest Faction</h2>
-<h3>
+<h3>StoneCasters</h3>
+   <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Life-Casting-Initiate">Life Caster Initiate</a></li>
+   <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Casting-Novitiate">Casting Novitiate</a></li>
+<h3>Golems</h3>
+<ul>
+   <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Fern-Golem">Fern Golem</a></li>
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Petrified-Wood-Golem">Petrified Wood Golem</a></li>
-</h3>
+</ul>
 <h3>Auxiliaries</h3>
 <ul>
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Deer-Rider">Deer Rider</a></li>
