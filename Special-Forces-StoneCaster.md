@@ -1,11 +1,11 @@
 <ins><b>Name:</b></ins> Special Forces StoneCaster <br/>
 <ins><b>Type:</b></ins> StoneCaster <br/>
 
-<ins><b>Description:</b></ins> <br/>
+<ins><b>Description:</b></ins> This StoneCaster is trained for long-term operations deep in enemy lines. Often committing guerilla actions and disrupting enemy logistics, this StoneCaster is trained to live off the land and operate without support, making it extremely good at harassing an enemy and drawing their attention away from an even bigger threat.<br/>
 
-<ins><b>Flavor Text:</b></ins> <br/>
+<ins><b>Flavor Text:</b></ins> Masters of harassing actions, these StoneCasters are a foe's worst nightmare. Able to disrupt a backline formation or destroy a supply wagon before escaping just as quickly, these StoneCasters can bring a force down through 1000 cuts.<br/>
 
-<ins><b>Visual Description:</b></ins> <br/>
+<ins><b>Visual Description:</b></ins> This is a human on foot wearing very light armor, almost entirely cloth-based except for their chest piece which should be leather. Their face should be covered with this cloth, much as a guerilla fighter would be. They should have a Khopesh in one hand and a spear in the other.<br/>
 
 <ins><b>Stats</b></ins> <br/>
 <i>Health:</i> 38<br/>
