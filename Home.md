@@ -7,4 +7,6 @@ This is a world of fantasy and magic, where magic is common in everyday life, ev
 <h1>Navigation</h1>
 This section covers navigating through the wiki to find documents. You can also use the sidebar on the right to find your document.
 
+<b><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Unit-Profiles-Homepage#forest-faction">Unit Profiles Homepage</a></b>
+
 
