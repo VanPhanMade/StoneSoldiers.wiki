@@ -4,6 +4,7 @@
 </ul>
 
 <h1>Unit Profiles</h1>
+<a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Unit-Profiles-Homepage#forest-faction>Unit Profile Homepage</a>
 <a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Unit-Template">Unit Template</a>
 <details><summary><h2>Desert Faction</h2></summary>
 <h3>StoneCasters</h3>
