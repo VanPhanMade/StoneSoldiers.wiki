@@ -1,0 +1,2 @@
+<h1>Unit Profiles Homepage</h1>
+Welcome to the unit profiles homepage. This page contains all the navigation for the various unit profiles that we currently have written up in the project, as well as a template for creating a new page and a document overview of what each part of the profile means.
