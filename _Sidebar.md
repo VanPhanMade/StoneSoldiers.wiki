@@ -5,7 +5,7 @@
 
 <h1>Unit Profiles</h1>
 <a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Unit-Template">Unit Template</a>
-<h2>Desert Faction</h2>
+<details><summary><h2>Desert Faction</h2></summary>
 <h3>StoneCasters</h3>
 <ul>
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Special-Forces-StoneCaster">Special Forces StoneCaster</a></li>
@@ -21,7 +21,9 @@
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Horse-Archer">Horse Archer</a></li>
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Sandwalker-Unit-Profile">Sandwalker</a></li>
 </ul>
-<h2>Forest Faction</h2>
+</details>
+
+<details><summary><h2>Forest Faction</h2></summary>
 <h3>StoneCasters</h3>
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Life-Casting-Initiate">Life Caster Initiate</a></li>
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Casting-Novitiate">Casting Novitiate</a></li>
@@ -35,3 +37,4 @@
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Deer-Rider">Deer Rider</a></li>
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Martial-Warrior">Martial Warrior</a></li>
 </ul>
+</details>
