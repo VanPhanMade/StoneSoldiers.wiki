@@ -3,6 +3,11 @@
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Creating-New-Issues-In-The-Project">Implementing Issues</a></li>
 </ul>
 
+<h1>Game Design</h1>
+<ul>
+   <li><a href="">Tutorial Breakdown</a></li>
+</ul>
+
 <h1>Unit Profiles</h1>
 <a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Unit-Profiles-Homepage#forest-faction">Unit Profile Homepage</a> <br/>
 <a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Unit-Template">Unit Template</a>
