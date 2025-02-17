@@ -5,7 +5,7 @@
 
 <h1>Game Design</h1>
 <ul>
-   <li><a href="">Tutorial Breakdown</a></li>
+   <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Tutorial-Breakdowon">Tutorial Breakdown</a></li>
 </ul>
 
 <h1>Unit Profiles</h1>
