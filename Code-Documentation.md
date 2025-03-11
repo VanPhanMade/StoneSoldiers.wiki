@@ -1,5 +1,5 @@
 # Overview
-The pages below outline the code systems used in Stone Soldiers, with systems and their relationships explained:
+The pages below outline the code systems used in Stone Soldiers, with systems and their relationships explained. Documentation of systems and changes are organized on a per scene basis.
 
 <h3> Scenes </h3>
 <ul>
