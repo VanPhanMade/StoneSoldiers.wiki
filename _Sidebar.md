@@ -8,6 +8,9 @@
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Tutorial-Breakdowon">Tutorial Breakdown</a></li>
 </ul>
 
+<h1>Narrative Design</h1>
+<a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Desert-Faction-Design-Overview">Desert Faction</a><br/>
+
 <h1>Unit Profiles</h1>
 <a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Unit-Profiles-Homepage#forest-faction">Unit Profile Homepage</a> <br/>
 <a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Unit-Template">Unit Template</a>
