@@ -16,7 +16,9 @@ The pages below outline the code systems used in Stone Soldiers, with systems an
 </ul>
 
 <h3> Additional Resources/Tools </h3>
+<ul>
 <li>Developers should be aware that audio manipulation is handled in FMOD: <a href="https://www.fmod.com/docs/2.03/unreal/welcome.html"> FMOD Unreal Documentation </a></li>
 <li>Map generation is currently handled in a tool developed in Godot, which writes the map into a json for our project to read. </a></li>
 <li>Other external resources (localization files, campaign units, saves) should all be located in the Data folder, located in the content folder of the project root. </a></li>
 <li>Located in the levels folder is a Design_Tests folder, for levels used to test singular features in a closed environment. </a></li>
+</ul>
