@@ -16,7 +16,7 @@ For the spells that this StoneCaster has access to I want them to focus on makin
 <h1>Golems</h1>
 
 <h2>Lion/Anubis Golem</h2>
-This golem is designed to be a fast-moving fragile heavy hitter that can pack a heavy punch but can be destroyed pretty easily if not properly managed. The lion form that this golem can take is a more fast-moving form, still able to dish out damage but not as much as its Anubis form, which packs more of a punch but lacks that same speed. In regards to which religious sect controls this golem, it is pretty generic as the form can be used in front-line, assassination, and more flexible roles in a force.
+This golem is designed to be a fast-moving fragile heavy hitter that can pack a heavy punch but can be destroyed pretty easily if not properly managed. The lion form that this golem can take is a more fast-moving form, still able to dish out damage but not as much as its Anubis form, which packs more of a punch but lacks that same speed. In regards to which religious sect controls this golem, it is pretty generic as the form can be used in front-line, assassination, and more flexible roles in a force. <br/>
 
 "Golem Points"-wise, this would be in the middle of the pack, so somewhat expensive but not absurdly so. This will allow practically every StoneCaster to bring at least one of these units and the unit will fit with practically any StoneCaster in the army. They are also "undedicated", not being a design of any specific deity so nearly any StoneCaster from the faction will be able to take them.
 
