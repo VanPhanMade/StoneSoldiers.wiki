@@ -11,7 +11,11 @@ This section covers navigating through the wiki to find documents. You can also 
 
 <b><a href="https://docs.google.com/presentation/d/1a0E9VzWoN-L9DuM5afIMgHNX0Hy4Uh70MnL4PNiOU2g/edit?usp=sharing"> Pitch Deck Homepage</a></b>
 
+<b><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Code-Documentation"> Code Documentation </a></b>
+
 <b><a href="https://docs.google.com/spreadsheets/d/10ZhLTC1wf2lxg11yAIOlmorHFo4g5EYitU9en6DkHYA/edit?gid=0#gid=0"> Financial Data </a></b>
+
+
 
 
 
