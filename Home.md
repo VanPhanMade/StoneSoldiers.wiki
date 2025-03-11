@@ -5,6 +5,7 @@ Welcome to the StoneSoldiers wiki! Here, you will find everything related to the
 This is a world of fantasy and magic, where magic is common in everyday life, even for the common man and woman. This reliance on magic has led to magnificent creations across various nations that have greatly improved the quality of life for nearly everyone. The dark underbelly of this world, however, is the near-constant conflict between these nations over magical resources and general control over the continent. This has led to the finest military creation of the age - the golem. Created and bonded to by StoneCasters (working name), these creatures carry immense power and quickly shaped the landscape of conflict since their introduction. The relationship between StoneCasters and their golems results in each golem having its own quirks, making each fight against an opponent challenging to manage newly arising abilities.
 
 <h1>Navigation</h1>
+
 This section covers navigating through the wiki to find documents. You can also use the sidebar on the right to find your document.
 
 <b><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Unit-Profiles-Homepage#forest-faction">Unit Profiles Homepage</a></b>
