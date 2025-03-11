@@ -1,3 +1,5 @@
+<h1>NOTE: WE WILL BE RENAMING AWAY FROM "STONECASTERS" ONCE WE HAVE A BETTER NAME</h1>
+
 <h1>What Are "StoneCasters"?</h1>
 "StoneCasters" are the most elite warriors in the world, often skilled in both the magical and martial arts. These warriors are most famous for their control of Golems, powerful creatures constructed from a wide variety of materials and powered through mana from a "StoneCaster". These golems come in a wide variety of shapes and sizes, ranging from humanoid constructs wielding weapons similar to those used by humans to more animalistic creatures that use claws and their fists to attack. While many golems can fit into a specific "class", i.e. a lion golem or a shield golem, the influence of a golem's controlling "StoneCaster" through the mana they pass onto the golem and the minute differences during the creation process means that similar golems may have very different traits.
 
