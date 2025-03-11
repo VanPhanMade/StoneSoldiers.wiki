@@ -9,6 +9,8 @@
 </ul>
 
 <h1>Narrative Design</h1>
+
+<h2>Faction Breakdowns</h2>
 <a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Desert-Faction-Design-Overview">Desert Faction</a><br/>
 
 <h1>Unit Profiles</h1>
