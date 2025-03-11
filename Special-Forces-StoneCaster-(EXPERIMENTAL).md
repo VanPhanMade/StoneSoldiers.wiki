@@ -27,7 +27,13 @@
 
 <ins><b>Actions</b></ins>
 <ul>
-   <li><i>Disperse!:</i> This unit immediately moves 3 hexes. All Golems this model controls adds 1 to their movement until the end of their next turn.</li>
+   <li><i>Disperse!:</i> This unit immediately moves 3 hexes. All Golems this model controls add 1 to their movement until the end of their next turn. 
+   </li>
+</ul>
+
+<ins><b>Spells</b></ins>
+<ul>
+   <li></li>
 </ul>
 
 <ins><b>Weapons</b></ins> <br/>
@@ -48,6 +54,8 @@
 <ul>
    <li>Rabbit/Coyote</li>
    <li>Eagle</li>
+   <li>Beetles</li>
+   <li>Serpent</li>
 </ul>
 <ins><b>Conferred Abilities</b></ins>
 <ul>
