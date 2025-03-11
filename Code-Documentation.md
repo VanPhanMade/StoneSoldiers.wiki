@@ -6,3 +6,9 @@ The pages below outline the code systems used in Stone Soldiers, with systems an
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Main-Menu-Scene">Main Menu Scene</a></li>
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Unit-Selection-SinglePlayer-Scene">Unit Selection Single Player</a></li>
 </ul>
+
+<h3> C++ Coding Standards </h3>
+<ul>
+   <li>For a majority of coding standards in C++ please refer to Unreal's C++ standards: <a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/epic-cplusplus-coding-standard-for-unreal-engine"> Unreal C++ Standards </a></li>
+   <li>It is STRONGLY advised for any developers working on any code, that they use Rider as their IDE: <a href="https://www.jetbrains.com/rider/buy/?section=personal&billing=yearly"> Unreal C++ Standards </a> With seats being provided by the company Crossing Worlds Entertainment LLC. </li>
+</ul>
