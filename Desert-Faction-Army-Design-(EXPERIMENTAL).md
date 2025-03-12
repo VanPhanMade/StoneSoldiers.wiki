@@ -16,6 +16,13 @@ This StoneCaster is designed to run special forces operations, i.e. guerilla tac
 This StoneCaster cannot control large or super complex golems (more because of the requirements of their tactics and training than anything else), however, they will have enough golem points to control plenty of medium or smaller golems. The majority of the golem's this StoneCaster would have access to are the "death" golem designs with some additional golems here and there. These "death" golems will lean into the stealthy and sneak-attacks that the "death" cult practices, but can still be used elsewhere for other roles.
 
 This StoneCaster's Spells and Conferred Abilities will also focus on this ambush tactics and using terrain to their advantage. Giving golems the ability to easily move through difficult terrain, reducing a golem's ability to be spotted, and creating cloud effects that block line of sight are all examples of the conferred abilities and spells that this StoneCaster could have.
+
+<h2>Form StoneCaster</h2>
+This StoneCaster is a Caster that has decided to take up a support role, focusing more on magical prowess and golem manufacturing than physical and martial prowess. While this makes them less effective as frontline combatants, their ability to control more and more powerful golems plus their more technical magical abilities make them incredibly valuable in a force.
+
+This StoneCaster is capable of controlling a large number of golems and are able to control some very complex and large golems due to their practice and skill with golems and mana. This StoneCaster is able to bring any golem from the "water" cult's designs plus some designs from other cults. This StoneCaster's golem availability will be wider than many other StoneCaster's due to their experience working with Golems.
+
+Their conferred ability allows golems that the StoneCaster controls to switch to an alternate form. This form is permanent for that StoneCaster (mostly important for campaigns), but any golem can take this new form as long as they are made from sand (so 99% of the faction's golems). The spells that this StoneCaster has are also varied and fit multiple roles, making this StoneCaster a bit of an all-rounder. From offensive spells to defensive and healing spells, this caster has Spells to handle a variety of scenarios.
  
 <h1>Golems</h1>
 
