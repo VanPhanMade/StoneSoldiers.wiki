@@ -11,8 +11,12 @@ If we introduce the concept of "Golem Points" to restrict the unit's options, th
 For the spells that this StoneCaster has access to I want them to focus on making charges more impactful and surprising while also including some disruption spells and spells that can help units break away from fighting so they can attempt another charge. Spells that protect the units on the approach, increase the charge range, and deny opportunity attacks (if they are included) are all good concepts. This StoneCaster should be an okay spell caster but it is not their primary focus and thus their spells need to be used carefully or they will run out of mana for spell casting.
 
 <h2>Special Forces StoneCaster</h2>
+This StoneCaster is designed to run special forces operations, i.e. guerilla tactics and flanking operations. With this in mind, the tactics that this StoneCaster tends to use are built around ambushing the enemy, sneaking forces up close before unleashing a quick attack before fading back into the forest or desert.
 
+This StoneCaster cannot control large or super complex golems (more because of the requirements of their tactics and training than anything else), however, they will have enough golem points to control plenty of medium or smaller golems. The majority of the golem's this StoneCaster would have access to are the "death" golem designs with some additional golems here and there. These "death" golems will lean into the stealthy and sneak-attacks that the "death" cult practices, but can still be used elsewhere for other roles.
 
+This StoneCaster's Spells and Conferred Abilities will also focus on this ambush tactics and using terrain to their advantage. Giving golems the ability to easily move through difficult terrain, reducing a golem's ability to be spotted, and creating cloud effects that block line of sight are all examples of the conferred abilities and spells that this StoneCaster could have.
+ 
 <h1>Golems</h1>
 
 <h2>Lion/Anubis Golem</h2>
