@@ -1,6 +1,6 @@
 <ins><b>Name:</b></ins> Eagle <br/>
 <ins><b>Type:</b></ins> Golem <br/>
-<ins><b>Stability:</b> Unstable <br/>
+<ins><b>Stability:</b></ins> Unstable <br/>
 
 <ins><b>Description:</b></ins> This golem is shaped similar to an eagle. This unit has two primary roles: scouting and hitting backline units. With its, mobility and the ability to fly over impassible terrain, this unit is able to reach areas the enemy is not prepared for and can spot units for the main armies advance<br/>
 
