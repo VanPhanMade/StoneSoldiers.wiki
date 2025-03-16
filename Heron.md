@@ -1,12 +1,12 @@
-<ins><b>Name:</b></ins> Eagle <br/>
+<ins><b>Name:</b></ins> Heron<br/>
 <ins><b>Type:</b></ins> Golem <br/>
 <ins><b>Stability:</b></ins> Unstable <br/>
 
-<ins><b>Description:</b></ins> This golem is shaped similar to an eagle. This unit has two primary roles: scouting and hitting backline units. With its, mobility and the ability to fly over impassible terrain, this unit is able to reach areas the enemy is not prepared for and can spot units for the main armies advance<br/>
+<ins><b>Description:</b></ins> This golem is shaped similar to a heron, thin and agile. This unit has two primary roles: scouting and hitting backline units. With its, mobility and the ability to fly over impassible terrain, this unit can reach areas the enemy is not prepared for and can spot units for the main armies advance<br/>
 
 <ins><b>Flavor Text:</b></ins> These golems serve as a Caster's personal reconnaissance, spotting the enemy and providing crucial intel for preparing ambushes. Once its observational tasks are completed, it goes on the attack, striking where the enemy is at its weakest.<br/>
 
-<ins><b>Visual Description:</b></ins> This unit is just an eagle, although it should have some embellishments to makeit  clear it is made from sand.<br/>
+<ins><b>Visual Description:</b></ins> This is a creature similar to a heron, lighter in structure and less outwordly aggressive than its eagle counterparts. What it lacks in aggresion its makes up with its agility, able to cross large distances quickly and being difficult to shoot down. Its form should be quite similar to a heron from Earth, although some distinctions should be made, and it should notably be made of sand and mud.<br/>
 
 <ins><b>Stats</b></ins> <br/>
 <i>Health:</i> 32 <br/>
@@ -36,3 +36,6 @@
 <i>Power:</i> 4 <br/>
 <i>Abilities:</i> <br/>
 <i>N/a</i>
+
+<h2>Reference</h2>
+![image](https://github.com/user-attachments/assets/d2b3dec8-c507-4706-aa06-a736114ab440)
