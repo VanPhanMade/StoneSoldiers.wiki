@@ -1,7 +1,7 @@
 <ins><b>Name:</b></ins> Sandwalker <br/>
 <ins><b>Type:</b></ins> Auxiliary <br/>
 
-<ins><b>Description:</b></ins> A powerful stealth attacker. Is capable of sneaking up on unsuspecting targets, dealing large amounts of damage before slinking back into the sand. Not able to withstand a counter-attack due to their lack of armor, but their speed and ability to disappear as quickly as they appeared help to negate that problem. <br/>
+<ins><b>Description:</b></ins> A powerful stealth attacker. Is capable of sneaking up on unsuspecting targets, dealing large amounts of damage before slinking back into the sand. Not able to withstand a counter-attack due to their lack of armor, but their speed and ability to disappear as quickly as they appeared help to negate that problem. A member of the Death cult.<br/>
 
 <ins><b>Flavor Text:</b></ins> The nation's silent assassins, feared by even the most confident of StoneCasters. One wrong move can bring their dual blades down upon your neck, silencing what life you had left. <br/>
 
