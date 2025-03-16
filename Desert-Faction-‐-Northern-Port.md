@@ -14,5 +14,5 @@ Near the geographical center of the city lies the city square, a wide-open space
 
 There are three main churches in the city, as there are in most cities. The water temple is located in the north of the city, nestled between the river and the harbor. This temple is the largest of the temples in the city, due to the prevalence of water and its flow to this city. As the central temple the majority of major religious holidays and ceremonies are held in this temple. On the opposite end of the city lies the Sun temple, a much smaller temple but still a major landmark within the city itself. Here smaller rites are performed alongside any rites related more directly with the sun god. Finally, outside the city limits away from the ocean and the river lies the the cemetary and the temple of death where major funeral rites are performed. This temple is far smaller than the other two, and is a place of great respect, although it has also come into disrepair and distrust as war and death have begun to creep in at the edges of society.
 
-<h2>Drawn Map of the City - V01</h2>
+<h2>Drawn Map of the City - V01 (Need to Figure Out Why Not Displaying)</h2>
 ![PortMap-V01](https://github.com/user-attachments/assets/5467f2c1-281d-42a2-9616-43369beddfb5)
