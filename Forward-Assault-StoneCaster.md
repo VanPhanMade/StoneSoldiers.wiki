@@ -1,7 +1,7 @@
 <ins><b>Name:</b></ins> Forward Assault StoneCaster <br/>
 <ins><b>Type:</b></ins> StoneCaster <br/>
 
-<ins><b>Description:</b></ins> A StoneCaster trained in forward assaults, crashing into the enemy's lines and disrupting their ability to fight while flankers wrap around and destroy the backlines. A skilled warrior and mage, these warriors strike fear in the hearts of their enemy and can cause many to rally well before they normally would.<br/>
+<ins><b>Description:</b></ins> A StoneCaster trained in forward assaults, crashing into the enemy's lines and disrupting their ability to fight while flankers wrap around and destroy the backlines. A skilled warrior and mage, these warriors strike fear in the hearts of their enemy and can cause many to rally well before they normally would. A member of the Sun Cult.<br/>
 
 <ins><b>Flavor Text:</b></ins> A master of the charge, these warrior mages are capable of pushing aside forces of stone as if they were sand. <br/>
 
