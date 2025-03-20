@@ -10,9 +10,10 @@ The pages below outline the code systems used in Stone Soldiers, with systems an
 <h3> C++ Coding Standards </h3>
 <ul>
    <li>For a majority of coding standards in C++ please refer to Unreal's C++ standards: <a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/epic-cplusplus-coding-standard-for-unreal-engine"> Unreal C++ Standards </a></li>
-   <li>It is STRONGLY advised for any developers working on any code, that they use Rider as their IDE: <a href="https://www.jetbrains.com/rider/buy/?section=personal&billing=yearly"> Unreal C++ Standards </a> With seats being provided by the company Crossing Worlds Entertainment LLC. </li>
+   <li>It is STRONGLY advised for any developers working on any code, that they use Rider as their IDE: <a href="https://www.jetbrains.com/rider/buy/?section=personal&billing=yearly"> Rider Download Page </a> With seats being provided by the company Crossing Worlds Entertainment LLC. </li>
    <li>Coding changes must be able to be demonstrate that they work in the build and not just the editor instance of the game.</li>
    <li>Deliverables included in pull request are, and not limited to: Screenshots/gifs insuring that the implementation works in the build, confirmation that changes can be received and tested by another developer, and a link to relevant documentation of new features/changes. </li>
+   <li>Additional reading for design patterns: <a href="https://refactoring.guru/design-patterns"> Refactoring Guru </a> </li>
 </ul>
 
 <h3> Additional Resources/Tools </h3>
