@@ -14,7 +14,10 @@ The pages below outline the code systems used in Stone Soldiers, with systems an
    <li>Music is centralized in FMOD 2.02.21: <a href="https://www.fmod.com/download#fmodstudio"> Download studio not FMOD for Unreal </a>. For audio engineers, changes to the project's Fmod are located in a separate repo: <a href="https://github.com/VanPhanMade/StoneSoldiersFMOD"> FMod Repo </a>. </li>
    <li>We are using the standard MSVC toolchain used for Unreal Engine C++. Engineers will need to navigate to: Visual Studios Installer -> Modify the Current VS -> Individual Components -> MSVC v 143 - VS 2022 C++ x64/x86 build tools (v14.38-17.8)</a>. </li> 
    <li>Not required but strongly recommended to use <a href="https://desktop.github.com/download/"> Git Desktop </a> for interfacing version control commands using GitHub. </li> 
-   <li>We are using advance sessions for speed up session hosting/joining process. <a href="https://vreue4.com/advanced-sessions-binaries"> Advance Sessions Plugin Files version 5.4.4 </a></li> 
+   <li>For plugins, they simply don't build correct so these are the already compiled plugin files: <a href="https://drive.google.com/drive/folders/17cd-PhWVvPtkyRUgBkSps14F7mZzQ0WH?usp=sharing"> Plugins </a>.
+</li> 
+
+
 </ul>
 
 <h3> C++ Coding Standards </h3>
