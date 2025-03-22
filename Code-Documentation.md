@@ -13,6 +13,8 @@ The pages below outline the code systems used in Stone Soldiers, with systems an
 
    <li>The project is built in Unreal Engine 5.4.4: <a href="https://www.unrealengine.com/en-US/download"> Unreal Engine Download </a>. </li>
 
+   <li>When cloning the project down from the repository for the first time, generate the binaries from source: Right click on .uproject -> Show more options -> Generate Visual Studios Projects. If the .uproject is not blue, there is an association error: <a href="https://www.youtube.com/watch?v=oab2DOixFs8&t=177s"> Association error fix </a>.</li>
+
    <li>Music is centralized in FMOD 2.02.21: <a href="https://www.fmod.com/download#fmodstudio"> Download studio not FMOD for Unreal </a>. For audio engineers, changes to the project's Fmod are located in a separate repo: <a href="https://github.com/VanPhanMade/StoneSoldiersFMOD"> FMod Repo </a>. </li>
 
    <li>We are using the standard MSVC toolchain used for Unreal Engine C++. Engineers will need to navigate to: Visual Studios Installer -> Modify the Current VS -> Individual Components -> MSVC v 143 - VS 2022 C++ x64/x86 build tools (v14.38-17.8)</a>. </li> 
