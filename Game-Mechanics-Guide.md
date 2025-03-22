@@ -30,3 +30,12 @@ Each unit will have two steps to their turn, moving followed by taking an action
 
 <h3>Movement</h3>
 At the start of a unit's turn it is able to move, traveling along a set number of clear hexes on the battle map, depending on its movement statistics. This movement step is how a unit is able to traverse the battle map and approach enemy units to fight them. The distance along the battle map they can travel is dependent on their movement statistic and the tiles they are trying to cross, with terrain types and any obstacles/features that are present on those tiles reducing or, occasionally, increasing the number of tiles the unit can traverse.
+
+<h3>Actions</h3>
+At the end of the unit's movement step, the unit must take one of the actions that is available to it. Every unit will have access to a small selection of actions, including making use of an item, attacking an enemy unit, and waiting. Once a unit has finished all steps of its action its turn ends and, if the player has any remaining units to active, the controlling player can pick another unit to activate.
+
+<h3>Combat</h3>
+The most common way to win a battle against an opponent is to defeat the enemy in combat. During a unit's action step, they may choose to make a combat action, in which case they will target an enemy unit with one of the weapons they possess and deal damage to that unit. The amount of damage dealt is determined by the stats of the attacking unit and the unit being attacked, in addition to the stats of weapon being used in the attack and any other effects including terrain and bonuses applied to either unit.
+
+<h2>Objectives</h2>
+Not every battle is simply a game of defeating the enemy force in direct combat. Sometimes other objectives are more important, such as securing a defensive position or gathering necessary supplies from the local environment. In the campaign, the objective of the mission will be pre-determined by the mission itself, but in multiplayer battles the players will select what objectives they want to play with.
