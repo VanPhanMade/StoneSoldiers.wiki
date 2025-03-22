@@ -29,9 +29,10 @@ The pages below outline the code systems used in Stone Soldiers, with systems an
 
 <h3> C++ Coding Standards </h3>
 <ul>
+   <li>When working on a new feature, create a new branch. When changes are complete, create an appropriate merge request as needed, where you must assign one of the leads to as an assignee to review your MR. </li>
+   <li>Deliverables included in pull request are, and not limited to: Screenshots/gifs insuring that the implementation works in the build, confirmation that changes can be received and tested by another developer, and a link to relevant documentation of new features/changes. </li>
    <li>For a majority of coding standards in C++ please refer to Unreal's C++ standards: <a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/epic-cplusplus-coding-standard-for-unreal-engine"> Unreal C++ Standards </a></li>
    <li>Coding changes must be able to be demonstrate that they work in the build and not just the editor instance of the game.</li>
-   <li>Deliverables included in pull request are, and not limited to: Screenshots/gifs insuring that the implementation works in the build, confirmation that changes can be received and tested by another developer, and a link to relevant documentation of new features/changes. </li>
    <li>Additional reading for design patterns: <a href="https://refactoring.guru/design-patterns"> Refactoring Guru </a> </li>
 </ul>
 
