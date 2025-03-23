@@ -24,7 +24,9 @@
 </ul>
 
 <h2>Faction Breakdowns</h2>
-<a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Desert-Faction-Design-Overview">Desert Faction</a><br/>
+<ul>
+   <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Desert-Faction-Design-Overview">Desert Faction</a></li>
+</ul>
 
 <h1>Unit Profiles</h1>
 <a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Unit-Profiles-Homepage#forest-faction">Unit Profile Homepage</a> <br/>
