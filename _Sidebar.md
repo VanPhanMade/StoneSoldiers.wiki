@@ -5,8 +5,13 @@
 
 <h1>Game Design</h1>
 <ul>
+   <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Game-Mechanics-Guide">Game Mechanics</a></li>
+</ul>
+
+<ul>
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Tutorial-Breakdowon">Tutorial Breakdown</a></li>
 </ul>
+
 
 <h1>Code Documentation</h1>
 <ul>
