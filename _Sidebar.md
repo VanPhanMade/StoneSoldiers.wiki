@@ -24,6 +24,7 @@
 <details><summary><h2>Faction Breakdowns</h2></summary>
 <ul>
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Desert-Faction-Design-Overview">Desert Faction</a></li>
+   <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Desert-Faction-Army-Design-(EXPERIMENTAL)">Desert Faction Army Design</a></li>
 </ul>
 </details>
 </ul>
