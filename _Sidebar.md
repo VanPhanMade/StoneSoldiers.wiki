@@ -19,15 +19,20 @@
 </ul>
 
 <h1>Narrative Design</h1>
-<ul>
-   <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/%22StoneCasters%22">Stone Casters Lore</a></li>
+<details><summary><h2>World Overview Lore</h2></summary>
+<li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/%22StoneCasters%22">Stone Casters Lore</a></li>
+</details>
+   
 <details><summary><h2>Faction Breakdowns</h2></summary>
 <ul>
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Desert-Faction-Design-Overview">Desert Faction</a></li>
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Desert-Faction-Army-Design-(EXPERIMENTAL)">Desert Faction Army Design</a></li>
+   <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Desert-Faction-%E2%80%90-Northern-Port">Desert Faction - Northern Port </a></li>
+   <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Desert-Faction-%E2%80%90-Port-Churches">Desert Faction - Port Churches </a></li>
+   <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Desert-Religion">Desert Faction - Religion </a></li>
 </ul>
 </details>
-</ul>
+
 
 
 
