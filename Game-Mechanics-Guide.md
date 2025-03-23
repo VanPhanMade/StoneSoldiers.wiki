@@ -1,5 +1,32 @@
 <h1>Overview</h1>
-This document aims to serve as a reference point for all of game mechanics that will be present in the game, organizing them in one location for reference during development until an official design document can be created. Initially this document will contain a rough overview of each mechanic until specific details can be formalized and are better understood. In an ideal world, when this document is fleshed out we should be able to essentially take entire paragraphs from this document to be used in the official design document.
+This document aims to serve as a reference point for all of game mechanics that will be present in the game, organizing them in one location for reference during development until an official design document can be created. Initially, this document will contain a rough overview of each mechanic until specific details can be formalized and are better understood. In an ideal world, when this document is fleshed out we should be able to essentially take entire paragraphs from this document to be used in the official design document.
+
+<h1>Units</h1>
+<h2>Overview</h2>
+The core elements that players bring into the game itself are units. Units are one or multiple soldiers that the player can control on the battlefield to take ground and attack enemy units. Each unit comes with its own set of stats and abilities, making selecting the correct units for the job is just as crucial as using them properly in the battle itself.
+
+<h2>Unit Types</h2>
+There are three main unit types: "StoneCasters", "Golems", and Auxiliary units, each with its own set of mechanics and recruitment rules.
+
+<h3>"StoneCasters"</h3>
+"StoneCasters" serve as the commanders of the army, leading a force of "Golems" and living soldiers alike into battle. These units are powerful mages, many of whom are also skilled martial artists, that are capable of creating "Golems" and have been trained for war as the elite commanders. While these units are incredibly powerful, they are also limited, and the death of one "StoneCaster" can result in a large portion of a force falling as the "golems" they controlled cease to function.
+
+<h3>"Golems"</h3>
+"Golems" are the masterful creations of "StoneCasters", given a magical core and powered by the "StoneCasters" own mana, these creations are dangerous weapons in the hands of a well-trained caster. More physically powerful than most living creatures and able to receive even more powers from their controller, these creations are fierce opponents that no regular soldiers wants to fight on their own.
+
+<h3>Auxiliaries</h3>
+Auxiliaries are the remainder of the armies forces, consisting of regular soldiers of various experience that support the "StoneCasters" and their "golems". These auxiliaries can simply be soldiers trained in anti-"golem" fighting or cavalry who can scout out the enemies advance and provide information to the main force. These units are generally weaker than the rest of the force, but the proper usage of auxiliary fighters can change the flow of the battle.
+
+<h2>Army Building</h2>
+This section will cover the how players can build a force for battle, either in a campaign or in a one off battle.
+
+<h3>Nations</h3>
+This game will contain various nations, spread out across a world map that have diverse cultures, economies, and military strategies. When playing the game players will need to first pick one of these nations to build their force out of. In the case of one off battles, each player will pick a nation as they desire, while in the case of a campaign setting the player will pick the campaign they wish to play at the start of the game which will determine the nation that they will be playing as.
+
+<h3>"StoneCasters" and "Golems"</h3>
+When building an army for a battle, a player may bring up to 3-4 "StoneCasters" (Dependant on playtesting), only bringing one copy of each "StoneCaster". This means that most "StoneCasters" will have a unique impact on the force and will generally try to feel distinct within the faction's forcelist. Each "StoneCaster" can also have up to 4 "Golems" linked to it, representing that the "StoneCaster" created these "golems" and are serving as their controller. The types of "golems" that a "StoneCaster" can control are determined by it's profile (see unit profiles below).
+
+<h3>Auxiliaries</h3>
 
 <h1>Battle Maps</h1>
 <h2>Overview</h2>
