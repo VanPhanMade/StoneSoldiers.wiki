@@ -21,12 +21,14 @@
 <h1>Narrative Design</h1>
 <ul>
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/%22StoneCasters%22">Stone Casters Lore</a></li>
-</ul>
-
-<h2>Faction Breakdowns</h2>
+<li><details><summary><h2>Faction Breakdowns</h2></summary>
 <ul>
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Desert-Faction-Design-Overview">Desert Faction</a></li>
 </ul>
+</details></li>
+</ul>
+
+
 
 <h1>Unit Profiles</h1>
 <a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Unit-Profiles-Homepage#forest-faction">Unit Profile Homepage</a> <br/>
