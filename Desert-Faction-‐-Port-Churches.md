@@ -27,5 +27,7 @@ An important note about this temple, and really a large majority of the city its
 
 <h3>Diagram</h3>
 
-![WaterTemple](https://github.com/user-attachments/assets/4b7ba00f-3c1f-4e13-9680-df220cad7c9a)
+![WaterTemple](https://github.com/user-attachments/assets/250641ab-4397-4bcd-9511-5ba1491ea912)
+![DesertTempleBlockoutV01](https://github.com/user-attachments/assets/e5234583-6619-454e-b73c-062119cc1c0e)
+
 
