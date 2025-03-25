@@ -54,3 +54,5 @@
    <li><i>Pathfinders:</i> This unit ignores the additional movement costs of moving through forest, mud, and shallow water.</li>
    <li><i>Draw from the Land:</i> This unit heals 2 hit points at the start of the controlling player's turn.</li>
 </ul>
+
+![Rough Sketch SFC](https://github.com/user-attachments/assets/95c33fa2-0c3a-46b0-97bb-7f2a82d68be4)
