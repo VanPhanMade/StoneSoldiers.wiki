@@ -37,5 +37,6 @@
 <i>Abilities:</i> <br/>
 <i>N/a</i>
 
-<h2>Reference</h2>
-![image](https://github.com/user-attachments/assets/d2b3dec8-c507-4706-aa06-a736114ab440)
+![image](https://github.com/user-attachments/assets/57909f4e-6973-4089-bef5-355bf473d7f8)
+![StoneSolider_UpdatedHeron](https://github.com/user-attachments/assets/08470758-a8a3-416a-a693-84de50b05744)
+
