@@ -15,13 +15,16 @@ The pages below outline the code systems used in Stone Soldiers, with systems an
 
    <li>When cloning the project down from the repository for the first time, generate the binaries from source: Right click on .uproject -> Show more options -> Generate Visual Studios Projects. If the .uproject is not blue, there is an association error: <a href="https://www.youtube.com/watch?v=oab2DOixFs8&t=177s"> Association error fix </a>.</li>
 
-   <li>Music is centralized in FMOD 2.02.21: <a href="https://www.fmod.com/download#fmodstudio"> Download studio not FMOD for Unreal </a>. For audio engineers, changes to the project's Fmod are located in a separate repo: <a href="https://github.com/VanPhanMade/StoneSoldiersFMOD"> FMod Repo </a>. </li>
+   <li>Music is centralized in FMOD 2.03.07: <a href="https://www.fmod.com/download#fmodstudio"> Download studio not FMOD for Unreal </a>. For audio engineers, changes to the project's Fmod are located in a separate repo: <a href="https://github.com/VanPhanMade/StoneSoldiersFMOD"> FMod Repo </a>. </li>
+
+![FMODVersions](https://github.com/user-attachments/assets/c6c34baa-7f3a-4b9f-880b-cffea518fa52)
+
 
    <li>We are using the standard MSVC toolchain used for Unreal Engine C++. Engineers will need to navigate to: Visual Studios Installer -> Modify the Current VS -> Individual Components -> MSVC v 143 - VS 2022 C++ x64/x86 build tools (v14.38-17.8)</a>. </li> 
 
    <li>Not required but strongly recommended to use <a href="https://desktop.github.com/download/"> Git Desktop </a> for interfacing version control commands using GitHub. </li> 
 
-   <li>For plugins, they simply don't build correctly so these are the already compiled plugin files: <a href="https://drive.google.com/drive/folders/17cd-PhWVvPtkyRUgBkSps14F7mZzQ0WH?usp=sharing"> Plugins </a>. Use these files to replace the plugin files after cloning the project. 
+   <li>For plugins, already built binaries are provided for any loading issues: <a href="https://drive.google.com/drive/folders/17cd-PhWVvPtkyRUgBkSps14F7mZzQ0WH?usp=sharing"> Plugins </a>. FMOD binaries can be downloaded from website. 
 </li> 
 
 
