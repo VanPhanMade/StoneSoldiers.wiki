@@ -1,8 +1,3 @@
-<h1>Pipeline Documentation</h1>
-<ul>
-   <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Creating-New-Issues-In-The-Project">Implementing Issues</a></li>
-</ul>
-
 <h1>Game Design</h1>
 <ul>
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Game-Mechanics-Guide">Game Mechanics</a></li>
@@ -16,6 +11,10 @@
 <h1>Technical Documentation</h1>
 <ul>
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Code-Documentation">Coding Standards and Overview</a></li>
+</ul>
+
+<ul>
+   <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Creating-New-Issues-In-The-Project">Implementing Issues</a></li>
 </ul>
 
 <h1>Narrative Design</h1>
