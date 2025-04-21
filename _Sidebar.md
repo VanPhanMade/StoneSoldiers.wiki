@@ -13,7 +13,7 @@
 </ul>
 
 
-<h1>Code Documentation</h1>
+<h1>Technical Documentation</h1>
 <ul>
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Code-Documentation">Coding Standards and Overview</a></li>
 </ul>
