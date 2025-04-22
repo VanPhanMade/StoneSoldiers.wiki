@@ -10,6 +10,8 @@ Onboarding guides based on role(s):
 
 <a href="https://docs.google.com/document/d/1vhGi2vrlxF1iWsVe9e0f4I5aYl2wzLAruA4W4wP4QoY/edit?tab=t.0">3D Skeletal Rig/IK expert</a>
 
+<a href="https://docs.google.com/document/d/1vhGi2vrlxF1iWsVe9e0f4I5aYl2wzLAruA4W4wP4QoY/edit?tab=t.0">Animator</a>
+
 <a href="https://docs.google.com/document/d/1vhGi2vrlxF1iWsVe9e0f4I5aYl2wzLAruA4W4wP4QoY/edit?tab=t.0">UI Developer</a>
 
 <a href="https://docs.google.com/document/d/1vhGi2vrlxF1iWsVe9e0f4I5aYl2wzLAruA4W4wP4QoY/edit?tab=t.0">2D Game Asset Developer</a>
@@ -31,6 +33,12 @@ Onboarding guides based on role(s):
 <a href="https://docs.google.com/document/d/1vhGi2vrlxF1iWsVe9e0f4I5aYl2wzLAruA4W4wP4QoY/edit?tab=t.0">Gameplay Designer</a>
 
 <a href="https://docs.google.com/document/d/1vhGi2vrlxF1iWsVe9e0f4I5aYl2wzLAruA4W4wP4QoY/edit?tab=t.0">Narrative Designer</a>
+
+--- Audio ---
+
+<a href="https://docs.google.com/document/d/1vhGi2vrlxF1iWsVe9e0f4I5aYl2wzLAruA4W4wP4QoY/edit?tab=t.0">Composer</a>
+
+<a href="https://docs.google.com/document/d/1vhGi2vrlxF1iWsVe9e0f4I5aYl2wzLAruA4W4wP4QoY/edit?tab=t.0">Audio Engineer</a>
 
 --- Business & Support ---
 
