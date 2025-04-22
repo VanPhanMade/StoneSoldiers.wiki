@@ -10,6 +10,10 @@
 
 <h1>Technical Documentation</h1>
 <ul>
+   <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Onboarding-Checklists">Onboarding Checklists</a></li>
+</ul>
+
+<ul>
    <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Code-Documentation">Coding Standards and Overview</a></li>
 </ul>
 
