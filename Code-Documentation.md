@@ -9,7 +9,7 @@ The pages below outline the code systems used in Stone Soldiers, with systems an
 
 <h3> Relevant system versions and downloads </h3>
 <ul>
-   <li>It is STRONGLY advised for any developers working on any code, that they use Rider as their IDE: <a href="https://www.jetbrains.com/rider/buy/?section=personal&billing=yearly"> Rider Download Page </a> With seats being provided by the company Crossing Worlds Entertainment LLC. For full setup, open Rider -> Settings in the top left drop down -> Unreal Engine under languages and frameworks ( Not the instance under C++ ) -> Manual Installation for RiderLink in Engine. In Unreal Engine: Edit -> Editor Preferences -> Source Code -> Change your IDE to Rider ( not Rider UProject ). Additionally, while in editor preferences, navigate to live coding and disable it. </li>
+   <li>It is STRONGLY advised for any developers working on any code, that they use Rider as their IDE: <a href="https://www.jetbrains.com/rider/buy/?section=personal&billing=yearly"> Rider Download Page </a> For full setup, open Rider -> Settings in the top left drop down -> Unreal Engine under languages and frameworks ( Not the instance under C++ ) -> Manual Installation for RiderLink in Engine. In Unreal Engine: Edit -> Editor Preferences -> Source Code -> Change your IDE to Rider ( not Rider UProject ). Additionally, while in editor preferences, navigate to live coding and disable it. </li>
 
    <li>The project is built in Unreal Engine 5.4.4: <a href="https://www.unrealengine.com/en-US/download"> Unreal Engine Download </a>. </li>
 
