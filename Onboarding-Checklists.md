@@ -57,3 +57,5 @@ Onboarding guides based on role(s):
 <a href="https://docs.google.com/document/d/12AZAVhevu0D2KTG5uD0dDwIMvqtdgV1AT-pqjRVS5Is/edit?tab=t.0"> Community Manager </a>
 
 <a href="https://docs.google.com/document/d/1eETGKmee3CW7MhgkXoOCx88OPtZN8M34ipcIYJ2DWVU/edit?tab=t.0"> Producer </a>
+
+<a href="https://docs.google.com/document/d/1eETGKmee3CW7MhgkXoOCx88OPtZN8M34ipcIYJ2DWVU/edit?tab=t.0"> Content Creator </a>
