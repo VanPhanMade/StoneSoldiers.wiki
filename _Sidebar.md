@@ -14,7 +14,7 @@
 </ul>
 
 <ul>
-   <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Code-Documentation">Setup Guide</a></li>
+   <li><a href="https://github.com/VanPhanMade/StoneSoldiers/wiki/Setup-Guide">Setup Guide</a></li>
 </ul>
 
 <ul>
